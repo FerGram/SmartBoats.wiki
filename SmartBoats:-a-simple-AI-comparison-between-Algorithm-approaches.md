@@ -1,5 +1,7 @@
 # SmartBoats: a simple AI comparison between Algorithm approaches
 
+<img src="https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/Banner.PNG" width="600">
+
 ## Description
 AI is a crucial aspect of games nowadays. Non-playable characters or NPCs make use of AI to adapt to different environments and provide a richer experience for the user. This prototype explores the performance of a simple crossover genetic algorithm and a stochastic beam search algorithm in a simple “pirates against boats” simulation. Besides, we will test each algorithm with two fitness curves to reward different kind of behaviors.
 
@@ -79,8 +81,8 @@ The SBS algorithms shared performance values with the genetic crossover algorith
 
 Again, we can see how the genetic crossover algorithm with point rewarding fitness curve performed better over time, although in this case, it wasn’t shown from the beginning. With a steady and upwards learning curve we can determine that this case also suits better for pirates.
 
-![](https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/BoatsAveragePoints.PNG)
-![](https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/PiratesAveragePoints.PNG)
+<img src="https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/BoatsAveragePoints.PNG" width="512">
+<img src="https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/PiratesAveragePoints.PNG" width="512">
 
 ## Conclusion
 This project has shown the difference in performance between a simple genetic crossover algorithm and a stochastic beam search for the “Pirates vs Boats” scenario. Each of them being tested with two different fitness curves.

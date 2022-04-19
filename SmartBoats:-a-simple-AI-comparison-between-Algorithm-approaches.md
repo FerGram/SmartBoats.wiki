@@ -59,7 +59,9 @@ Whilst running the simulation, the results were being saved in a CSV file for la
 
 Note that before having the final results, all weights and variables were tweaked and tested to check if these lead to different results. Unless very big changes were made, which would break data consistency, learning curves did lean towards the same results.
 
-[Boats graph over 1200 generations]
+![Boats average graph over 1200 generations](https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/BoatsComparison.PNG)
+
+
 
 As we can see, genetic algorithm results for boats meant a big improvement. Their performance significantly changed between algorithm approaches. During the simulation, boats using the genetic algorithm adapted better to the environment which resulted in lowering the amount of ray casts and vision length in exchange of a high increase in their speed to collect as many boxes as possible. 
 
@@ -69,7 +71,7 @@ In the case of SBS algorithm, the fitness curve didn’t create a significant im
 
 That said, the genetic algorithm with a point rewarding fitness curve stood out all the above, producing a steady and up hill learning curve with more room for improvement. This combination seems to be the most suitable for boats. 
 
-[Pirates graph over 1200 generations]
+![Pirates average graph over 1200 generations](https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/PiratesComparison.PNG)
 
 As for pirates, the graph is more balanced. Highlight that in this case, genetic algorithm with fitness formula performed the worst. After a good learning curve, the performance drastically decreased during the last 150 generations.
 
@@ -77,6 +79,8 @@ The SBS algorithms shared performance values with the genetic crossover algorith
 
 Again, we can see how the genetic crossover algorithm with point rewarding fitness curve performed better over time, although in this case, it wasn’t shown from the beginning. With a steady and upwards learning curve we can determine that this case also suits better for pirates.
 
+![](https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/BoatsAveragePoints.PNG)
+![](https://github.com/FerGram/SmartBoats/blob/main/PythonPlottingEnvironment/Project%20Results/PiratesAveragePoints.PNG)
 
 ## Conclusion
 This project has shown the difference in performance between a simple genetic crossover algorithm and a stochastic beam search for the “Pirates vs Boats” scenario. Each of them being tested with two different fitness curves.
